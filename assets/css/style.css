@@ -1,0 +1,38 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500px;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+body {
+  text-align: center;
+  width: 50%;
+  height: 400px;
+  max-width: 1000px;
+  min-height: 200px;
+  padding: 5%;
+  background-image: url(../img/sfondo.png);
+  padding-top: 5%;
+}
+header {
+  background-color: #007f9d;
+  text-align: center;
+  margin-bottom: 5px;
+}
+main {
+  background-color: white;
+}
+h1 {
+  text-align: left;
+  font-size: 30px;
+  font-weight: bold;
+  font-family: "Poppins", sans-serif;
+}
+.code {
+  background-color: #acacac8e;
+  padding: 1px 1px;
+  border-radius: 4px;
+  box-shadow: 0px 0px 0px 1.3px rgba(0, 0, 0, 0.384);
+}
